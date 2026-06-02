@@ -19,6 +19,6 @@
  (name crosspoint_cli)
  (synopsis "CLI to interact with a Crosspoint e-reader")
  (description "CLI that can perform basic operations with an e-reader using the Crosspoint firmware")
- (depends ocaml)
+ (depends ocaml yojson piaf)
  (tags
   ("crosspoint" "e-reader")))

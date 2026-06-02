@@ -1,2 +1,4 @@
 (library
- (name crosspoint_cli))
+ (name crosspoint_cli)
+ (flags (:standard -w -69-34-37-32-26))
+ (libraries yojson piaf))

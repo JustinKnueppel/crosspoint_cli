@@ -1,4 +1,4 @@
 (executable
  (public_name crosspoint_cli)
  (name main)
- (libraries crosspoint_cli))
+ (libraries crosspoint_cli piaf eio_main))

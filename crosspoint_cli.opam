@@ -13,6 +13,8 @@ bug-reports: "https://github.com/JustinKnueppel/crosspoint_cli/issues"
 depends: [
   "dune" {>= "3.20"}
   "ocaml"
+  "yojson"
+  "piaf"
   "odoc" {with-doc}
 ]
 build: [
